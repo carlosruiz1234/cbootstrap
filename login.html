@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <!-- Menú -->
+    <nav class="navbar my-navbar navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <i class="bi bi-house-fill" style="font-size: 40px;"></i>
+        </a>
+        <div>
+          <a class="btn btn-sm my-purple me-2" href="login.html">Iniciar Sesion</a>
+          <a class="btn btn-sm my-purple" href="signup.html">Registrarse</a>
+        </div>
+      </div>
+    </nav> 
+
+    <!-- Formulario de Login -->
+    <div class="container mt-5 ">
+      <div class="row justify-content-center "><!--row propiedad de boostrap organiza los elementos -->
+        <div class="col-md-10 col-lg-8 "><!--lo k hace dar a entender es k en pantallas medianas ocupara 10 a 12 columnas y pantallas como computador ocupara 8 a 12 col-->
+          <div class="card borde-sombra"><!--es la tarjeta visual k vemos k contiene un formulario-->
+            <div class="card-body p-0"><!--es la parte donde va el contenido y p es el contenido interno y el espacio k va a tener en este caso 0-->
+              <div class="row g-0"><!--crea una fila nueva con row y con g k es gap crea columnas y un espaciado de 0-->
+                
+                <!-- Columna de la imagen -->
+                <div class="col-md-6 d-none d-md-block"><!--divide la pantalla en la mitad gracias a col-md-6 y en pamtallas pequeñas esta imagen desaparecera y en pantallas mas grandes aparecera -->
+                  <img 
+                    src="imagenes/fondo1.png"
+                    alt="Login" 
+                    class="img-fluid h-100 object-fit-cover rounded-start "
+                    style="min-height: 500px;"
+
+                  ><!--direccion de la imagen img-fluid nunca sea mas grande k el ocntenedor en este caso el div de arriba con h-100 ocupa el 100 el espacio del contenedor del padre-->
+                  <!-- object fit ... hace k la imagen no se deforme  y round.. redondea solo la esquina izquierda para k se complemete con la card-->
+                </div>
+
+                <!-- Columna del lado derecho -->
+                <div class="col-md-6"><!--con esto ocupara las pantallas grandes la mitad del contenedor-->
+                  <div class="p-4 p-md-5"><!--padding 4 en pantallas pequeñas y padding 5 en pantallas medianas y grandes-->
+                    <br>
+                    <br>
+                    <br>
+                    <br>
+                    <br>
+                    <br>
+                    <h3 class="text-center mb-3">Iniciar Sesión</h3>
+                    <form>
+                      <div class="mb-5 mt-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" placeholder="tu@email.com">
+                      </div>
+
+                      <div class="mb-5 mt-3">
+                        <label class="form-label">Contraseña</label>
+                        <input type="password" class="form-control" placeholder="Tu contraseña">
+                      </div>
+                      
+                      <button type="submit" class="btn my-purple w-100">Entrar</button>
+                    </form>
+
+                    <p class="text-center mt-3 mb-0">
+                      ¿No tienes cuenta? <a href="signup.html">Regístrate Aqui</a>
+                    </p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

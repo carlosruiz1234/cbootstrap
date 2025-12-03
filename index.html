@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akuma No-Mi </title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+    <!-- Aqui es donde va  a ir el Menu  -->
+  <body>
+    <nav class="navbar my-navbar navbar-dark"> <!--algunas de estas son funciones de boostrap como navbar que hace k la barra se centre sea responsivo s ecentre etc--> 
+      <div class="container"><!--“todo lo k va en este container va ordena centrado y bonito k es una propiedad boostrap-->
+        <a class="navbar-brand" href="index.html"><!--navbar brand se centra mas en el diseño ya sea un  logo o un titulo lo pone graande y le acomoda el color en si y href es donde queremos navegaro ir-->
+          <i class="bi bi-house-fill" style="font-size: 40px;"></i><!--icono de boostrap-->
+        </a>
+        <div>
+          <a class="btn btn-sm my-purple-outline me-2" href="login.html">Iniciar Sesion</a>
+          <a class="btn btn-sm my-purple" href="signup.html">Registrarse</a>
+        </div>
+      </div>
+    </nav>
+      
+    <div class="container mt-5"><!--esto centra igual k el continer de arriba propiedad de boostrap mantiene un ancho maximo para k no se estire tanto mt 5 es simplemente margin top  5px-->
+      <h1 class="text-center mb-5">Welcome to Akuma No-Mi</h1><!--text center es para centrar el texto y mb 5 es margin bottom 5px-->
+      <div class="text-center mb-5"><!--boton para abrir el modal con margin botom de 5px-->
+        <button class="btn btn-my-morado btn-lg" data-bs-toggle="modal" data-bs-target="#miModal"><!--toggle le dice k va a abir run modal y el target le dice k modal va a brir con exavttitud en este caso va a brir el de abajo-->
+          History about Akuma No-Mi
+        </button>
+      </div>
+
+      <!-- CARRUSEL -->
+      <div id="miCarrusel" class="carousel slide" data-bs-ride="carousel">
+        <!--tiene un nombre unico para que sea posible controlarlo desde otros botons y carrosuel slide hace k lo convierta en si en un carrusel y selide hace k tenga la animacion de deslizar y el ultimo hace la animacion por si solo sin k el usuario tenga que hacer nada-->
+        <!-- estas son las imagenes del carrusel -->
+        <div class="carousel-inner"><!--en este contenedor se van a guardar todas las imagenes  No es porpiedad de bootstrap-->
+
+          <!-- Primera imagen -->
+          <div class="carousel-item active"><!--representa una diapositiva de la caja k es carrousel inner-->
+            <img src="imagenes/MeraMera.jpeg" class="d-block w-100" alt="mera-mera no mi"><!--d block es display block w 100 es width 100% alt es texto alternativo-->
+            <div class="carousel-caption d-none d-md-block"><!--el carou-cap... es muy util por k nos deja poner texto encima de la imagen y le agg varias estilos como centrado blanco y con sombra-->
+              <h5>Mera Mera no mi</h5>
+            </div><!--el d y el dm sirve para decidir si mostrar el texto o no dependiendo del tamaño de los pixeles k son si es mas de 768px ya k si no se aplica esto se taparia l aimagen x el texto y esto  lo k hace es esconder la imagen-->
+          </div>
+
+          <!-- Segunda imagen -->
+          <div class="carousel-item"><!--este va secunadrio  ya k no tiene el active-->
+            <img src="imagenes/GomuGomu.jpeg" class="d-block w-100" alt="gomu gomu no mi"><!--son las mismas propiedades de antes display block ya que el display block esto ayuda  empezar una nueva linea separado d elos demas items -->
+            <div class="carousel-caption d-none d-md-block ">
+              <h5>Gomu Gomu No mi</h5>
+            </div>
+          </div>
+
+          <!-- Tercera imagen -->
+          <div class="carousel-item">
+            <img src="imagenes/YomiYomi.jpeg" class="d-block w-100" alt="Yomi Yomi no mi">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Yomi Yomi no mi</h5>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Botón anterior -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#miCarrusel" data-bs-slide="prev"><!--la primera clase es muy util por k de una vez le define gracias aboostrap posicion izq flecha izquierd y imagen opacidad etc es muy util-->
+          <!--el button solo especifica k se debe comportaer como un boton  data bs target indica a k carrusel le esta aplicando el boton, data slide prev indica k tiene k mover las imagenes hacia atras-->
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <!-- Botón siguiente -->
+        <button class="carousel-control-next" type="button" data-bs-target="#miCarrusel" data-bs-slide="next"><!--eso hace lo mismo k el otro pero con el next indica k es el siguiente-->
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+
+      <p class="text-center mt-5">Este es un ejemplo simple con Bootstrap 5</p><!-- un parrafo con el texto centrado y un espaciado de 5px -->
+    </div>
+
+    <!-- MODAL -->
+    <div class="modal fade" id="miModal"><!--modal le especifica boostrap k se va a abrir un modal fade le divce k se abriara suave al abrirse y el id es para llamarlo con un id-->
+      <div class="modal-dialog modal-sl"><!--es la caja donde se abirar el modal podemos cambiar el tamaño si queremos -->
+        <div class="modal-content"><!--aqui va a ir todo el contendio del modal-->
+
+          <div class="modal-header"><!--este es una clase encabezado que contiene un modal title k hace k se vea como un tipo titulo -->
+            <h5 class="modal-title">History about akuma no mi</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button><!--el btn close es una propiedad de boostrap k solo genera un icono y con data bs dismiss modal hace que se cierre el modal-->
+          </div>
+
+          <div class="modal-body "><!--este es el cuerpo del modal lo k se vera en el centro-->
+            <p> Se cree que una civilización avanzada usó su ciencia para crear estas frutas, que representan los sueños y las capacidades sobrehumanas que la gente anhelaba, como el deseo de un poder superior.</p>
+            
+          </div>
+
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button><!--este boton crea un boton secundario osea gris y le dice k cierre el modal-->
+            <button type="button" class="btn btn-primary">Guardar</button><!--este boton no tiene ninguna funcion pero es guradar para complementar y asemjearse a un modla-->
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,114 @@
+/* Estilos básicos para el body */
+body {
+    background-color: #f8f9fa;
+    font-family: Arial, sans-serif;
+}
+
+/* Espaciado en el navbar */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.my-navbar {
+background-color: #2e2e2e;
+}
+.my-purple-outline {
+    border: 2px solid purple;
+    background-color: transparent;
+    color: white;
+}
+.my-purple-outline:hover {
+    background-color: #4b0082;
+    color: white;
+}
+
+.my-purple{
+    background-color: purple;
+    color: white;
+}
+.my-purple:hover{
+    background-color: #4b0082;
+    color: white;
+}
+
+.btn-my-morado{
+    background-color: purple;
+    color: white;
+    border-radius: 25px;
+    border:none;
+
+}
+
+
+.btn-my-morado:hover{
+    background-color: #4b0082;
+    color: white;
+}
+
+/* Estilo para las tarjetas (cards) */
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Hover en botones */
+.btn:hover {
+    transform: translateY(-4px);
+    transition: all 0.6s;
+}
+
+/* Estilo para el carrusel - CORREGIDO */
+.carousel-inner {
+    max-height: 500px;
+    background-color: #000000; /* Fondo oscuro */
+    border-radius: 20px;
+}
+input.form-control:focus{
+    border-color:#4b0082;
+    box-shadow: 0 0 5px #8a2be2 ;
+}
+.borde-sombra{
+    box-shadow: 0 0 5px #8a2be2 ;
+    border-radius: 20px;
+}
+.carousel-item {
+    height: 450px;
+    background-color: #27272734;
+}
+
+.carousel-inner img {
+    border-radius: 20px;
+    object-fit: contain;
+    max-height: 450px;
+    width: 100%; /* Vuelve a 100% para que Bootstrap funcione */
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.692);
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+.titulo-cursiva{
+    font-family: cursive;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* Centrar contenido */
+.text-center {
+    text-align: center;
+}
+
+/* Espaciado general */
+.mt-4 {
+    margin-top: 1.5rem;
+}
+
+.mt-5 {
+    margin-top: 3rem;
+}
+
+.mb-4 {
+    margin-bottom: 1.5rem;
+}
